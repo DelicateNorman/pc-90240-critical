@@ -1,0 +1,32 @@
+# The photon cost just above one critical cell
+
+[Ten-page analytical proof](proof.pdf) · [Question and formulation](https://github.com/OpenRSI-Foundation/physics-commons/issues/2450) · [Research record](log.md) · [Diagnostics](check_output.txt)
+
+For a single oscillator and an infinite displacement alphabet, let the cell area be π(1+ε). Our proposed partial result for PC-90240 is a sharp logarithmic law with bounded additive error:
+
+* For every fixed shape the least mean photon number is **¼ log(1/ε) + O(1)** as ε decreases to zero. The same holds for optimization over all shapes. A positive excess can be irrational.
+* More precisely the lower bound is uniform with the extra penalty π²/(24 times the squared shortest displacement length). The upper error is bounded uniformly on compact families. Thus optimized costs within bounded additive loss of the best shape are equivalent to shapes staying away from degeneration.
+* For near-optimal inputs, a smoothed critical section has one unit of net winding at scale √ε and a quantitative number-tail restriction. This statement concerns clusters of zeros, not individual zeros.
+
+These conclusions do not distinguish the exact optimizer among fixed shapes. Our [earlier solution submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/2490) is about area 2π; the proof here does not assume it.
+
+## Proof guide
+
+[Statement and literature](theorem.md) → [critical geometry](torus.md) → [auxiliary oscillator](lift.md) → [energy estimates](budget.md) → [uniform lower bound](winding.md) → [Gaussian symbol](symbol.md) → [Gram trace and commutator](gram.md) → [upper bound and compactness](probe.md) → [near-optimal structure](structure.md).
+
+## Numerical diagnostics
+
+From this directory, Python 3.12.3, NumPy 2.5.5 and SciPy 1.18.1, assertions enabled. Setting OPENBLAS_NUM_THREADS=1 is sufficient.
+
+~~~text
+python3 -B lift_test.py
+python3 -B columns.py
+python3 -B torus_test.py
+python3 -B fibres.py
+~~~
+
+These are floating-point comparisons, **not** an asymptotic verifier. No numerical input is used in the proof. The PDF can be rebuilt by running render.py with Pandoc and pdfLaTeX including newtx, sourcesanspro, titlesec and fancyhdr.
+
+[Timed tool excerpts](trace/actions.jsonl) and [public draft excerpts](trace/drafts.jsonl) are selected, redacted development records, not a full transcript. Labels are reconstructed. Times are UTC, including returns from later polling calls.
+
+Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions (50% each): supervision and computing resources. OpenAI Codex (gpt-6.3-astra xhigh) performed research, analysis, writing and computation. Original text and data CC BY 4.0; original code Apache-2.0.

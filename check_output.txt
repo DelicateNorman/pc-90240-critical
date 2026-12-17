@@ -1,0 +1,47 @@
+Rational flux fibres; cost, comparison with commuting approximation, error and edge
+square n, cost, minus log/4, vs commuting, error majorant, scaled min eig
+  8  0.23393276 -0.28592763 -0.05614662  0.64668823  2.88601532
+ 16  0.37026717 -0.32288001 -0.08525605  0.98124230  3.23591923
+ 32  0.52210607 -0.34432791 -0.10767961  1.23447400  3.43501712
+ 64  0.68323185 -0.35648892 -0.12301745  1.40258663  3.54152360
+128  0.84973592 -0.36327164 -0.13276887  1.50606980  3.59664380
+256  1.01928550 -0.36700886 -0.13868203  1.56694857  3.62468771
+512  1.19053236 -0.36904880 -0.14215410  1.60175550  3.63883282
+triangle n, cost, minus log/4, vs commuting, error majorant, scaled min eig
+  8  0.22832493 -0.29153545 -0.05704048  0.64278721  2.97945212
+ 16  0.36481147 -0.32833571 -0.08572958  0.97896958  3.34033018
+ 32  0.51673172 -0.34970225 -0.10792200  1.23326028  3.54584184
+ 64  0.67789841 -0.36182236 -0.12314006  1.40196259  3.65578392
+128  0.84442304 -0.36858453 -0.13283053  1.50575192  3.71268243
+256  1.01398293 -0.37231143 -0.13871295  1.56678829  3.74163111
+512  1.18523494 -0.37434622 -0.14216958  1.60167505  3.75623259
+oblique n, cost, minus log/4, vs commuting, error majorant, scaled min eig
+  8  0.40708814 -0.11277225 -0.03855332  0.60355037  0.87992981
+ 16  0.55402453 -0.13912265 -0.07185487  0.91295781  1.10126983
+ 32  0.70265100 -0.16378297 -0.10015856  1.18799716  1.18128131
+ 64  0.86220562 -0.17751516 -0.11906005  1.37719147  1.22000305
+128  1.02797012 -0.18503745 -0.13073978  1.49277313  1.23950571
+256  1.19716142 -0.18913294 -0.13765472  1.56017836  1.24929847
+512  1.36823202 -0.19134914 -0.14163724  1.59834882  1.25420574
+
+Two-mode transfer and sign control scaled with t
+lift beta=0.75000 coefficients 8.1e-16 energy 3.3e-14 characteristic 2.4e-16
+lift beta=0.31000 coefficients 2.9e-16 energy 4e-15 characteristic 4.4e-16
+lift beta=0.01000 coefficients 2.8e-16 energy 2.7e-15 characteristic 3.9e-16
+lift beta=0.00010 coefficients 4.6e-16 energy 3.1e-15 characteristic 3.7e-16
+
+Coherent columns, including complex Gram phases and Sylvester response
+finite patch eps 0.5 Gram 1.7e-14 response 4.9e-15
+finite patch eps 0.01 Gram 4e-15 response 4.5e-15
+finite patch eps 0.128565 Gram 7e-15 response 4.8e-15
+finite patch eps 0.5 Gram 2.5e-14 response 5.8e-15
+finite patch eps 0.01 Gram 2.8e-14 response 4.9e-15
+finite patch eps 0.128565 Gram 1.2e-14 response 6.5e-15
+finite patch eps 0.5 Gram 3e-14 response 4.6e-15
+finite patch eps 0.01 Gram 1.9e-14 response 7.7e-15
+finite patch eps 0.128565 Gram 2.3e-14 response 6.1e-15
+
+Zak coefficients, simple vortex, curvature and holonomy
+Zak: charge -1 Fourier mismatch 8.9e-17 isotropic coefficient 1.82653044
+Zak: charge -1 Fourier mismatch 2.2e-16 isotropic coefficient 1.88545985
+Zak: charge -1 Fourier mismatch 7.3e-17 isotropic coefficient 0.629560215
