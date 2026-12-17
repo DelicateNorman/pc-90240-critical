@@ -1,0 +1,42 @@
+constants.py: zeta series and Fourier/eta balls
+core [-0.002344833373253351090306798383380282072819825 +/- 1.37e-48] triangular constant [-0.3767210761249222650493845584725273360459310 +/- 1.43e-45]
+square constant [-0.3714288248666580666805875021974799381367999 +/- 1.65e-44] gap [0.005292251258264198368797056275047397909131082 +/- 1.03e-46]
+oblique [-0.1939034898356386901178 +/- 3.10e-23]
+finite-part enclosures and Fourier dominance passed
+
+halves.py: reciprocal Gaussian sums and doubling
+doubling [-0.19579719635341838823597267344955551405 +/- 4.90e-39]
+doubling [-0.20108944761168258660476972972460291195 +/- 4.24e-39]
+doubling [-0.018271861322399011673216129315278692590 +/- 4.17e-40]
+doubling [0.0052922512582641983687970562750473979091 +/- 3.11e-41]
+
+euler.py: explicit Euler-Maclaurin remainder and doubling
+core Euler-Maclaurin [-0.002344833373253351090306798383380282072819825001 +/- 3.55e-49]
+triangular via doubling and EM [-0.37672107612492226504938455847252733604593100 +/- 1.43e-45]
+
+prefix.py: perturbations and failure controls
+480 finite-rank/radius tests; strict phase and displaced occupation controls OK
+
+compare.py: keep phase sensitivity separate
+sample 32 residual 0.027018822 normalized 0.2494715 phase effect 1.11e-16
+sample 64 residual 0.014898718 normalized 0.2292726 phase effect 3.33e-16
+sample 128 residual 0.008136549 normalized 0.2146479 phase effect 3.55e-15
+sample 256 residual 0.004409641 normalized 0.2035766 phase effect 1.78e-15
+sample 512 residual 0.002374860 normalized 0.1949126 phase effect 9.33e-15
+sample 32 residual 0.027100917 normalized 0.2502295 phase effect 8.88e-16
+sample 64 residual 0.014939906 normalized 0.2299064 phase effect 5.11e-15
+sample 128 residual 0.008157182 normalized 0.2151922 phase effect 7.77e-16
+sample 256 residual 0.004419968 normalized 0.2040533 phase effect 1.73e-14
+sample 512 residual 0.002380025 normalized 0.1953366 phase effect 3.64e-14
+sample 32 residual 0.030120543 normalized 0.2781105 phase effect 2.88e-08
+sample 64 residual 0.016388335 normalized 0.2521959 phase effect 1.33e-15
+sample 128 residual 0.008866043 normalized 0.2338925 phase effect 1.53e-14
+sample 256 residual 0.004770552 normalized 0.2202384 phase effect 1.2e-14
+sample 512 residual 0.002554354 normalized 0.2096443 phase effect 4.17e-14
+square minus triangle [0.00537435 0.00533344 0.00531288 0.00530258 0.00529742]
+oblique minus triangle [0.18591931 0.1843072  0.18354708 0.1831785  0.18299708]
+
+coherent_test.py: derivative direction, rank and winding
+perturbed shift circle 4.0 min modulus 0.9908271673069295 winding -1.0000000000000002
+perturbed shift circle 5.0 min modulus 0.994906423800168 winding -1.0000000000000002
+three complex probes: coherent derivatives and rank-one deficit OK
